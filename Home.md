@@ -17,19 +17,3 @@ El esquema de StackExchange debe similar al de StackOverflow. Se encuentra en el
 7 WikiPlaceholder
 
 8 PrivilegeWiki
-
-1 Question
-
-2 Answer
-
-3 Wiki
-
-4 TagWikiExcerpt
-
-5 TagWiki
-
-6 ModeratorNomination
-
-7 WikiPlaceholder
-
-8 PrivilegeWiki
